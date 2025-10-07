@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Face Detection Demo</string>
+    <string name="start_face_detection">Start Face Detection</string>
+    <string name="capture">Capture</string>
+    <string name="status_ready">Ready to capture</string>
+    <string name="camera_permission_required">Camera permission required</string>
+    <string name="face_guide_circle">Face guide circle</string>
+</resources>

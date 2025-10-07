@@ -1,0 +1,3 @@
+include ':face-detection-lib'
+include ':sample-app'
+rootProject.name = "FaceDetectionLibrary"
